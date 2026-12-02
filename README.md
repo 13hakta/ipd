@@ -123,7 +123,7 @@ upload directory.
 
 ## Installation
 
-Requirements: Python 3.9 or newer, Docker and docker-compose on the host.
+Requirements: Python 3.10 or newer, Docker and docker-compose on the host.
 
 - Add user<br>`adduser ipd`
 - Add user to docker group<br>`addgroup ipd docker`
